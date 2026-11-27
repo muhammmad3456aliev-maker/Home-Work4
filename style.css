@@ -1,0 +1,46 @@
+.item {
+    width: 33%;
+    height: 200px;
+    background-color: gray;
+    border-radius: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+header{
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+.list{
+    display: flex;
+    gap: 30px;
+}
+
+.menu{
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .container {
+        flex-direction: column;
+    }
+    .item {
+        width: 100%;
+    }
+    .list{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+     
+}
