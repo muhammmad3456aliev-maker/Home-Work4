@@ -1,35 +1,33 @@
-.item {
-    width: 33%;
-    height: 200px;
-    background-color: gray;
-    border-radius: 20px;
-}
-body{
-    font-family: Arial, Helvetica, sans-serif;
-}
-.section {
-    display: flex;
-    gap: 20px;
-    max-width: 1200px;
-    margin: auto;
+
+* {
+    margin: 0;
+    padding: 0;
 }
 
-header{
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
     max-width: 1200px;
     margin: auto;
+    padding: 20px 24px;
     justify-content: space-between;
     display: flex;
     align-items: center;
 }
 
-.list{
+.list {
     display: flex;
     gap: 30px;
 }
 
-.menu{
+.menu {
     display: none;
 }
+
+
 .section {
     display: flex;
     align-items: center;
@@ -66,7 +64,7 @@ header{
 
 .photo {
     width: 50%;
-    height: 300px;
+    height: 367px;
     position: relative;
 }
 
@@ -79,7 +77,7 @@ header{
 }
 
 .green {
-    width: 100%;
+    width: 90%;
     height: 367px;
     background-color: #c9f3e7;
     position: absolute;
@@ -87,7 +85,72 @@ header{
     left: 50px;
 }
 
-  @media (max-width: 500px) {
+
+.about {
+    background-color: #f7f9f9;
+    padding: 100px 24px;
+}
+
+.aw {
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+
+.ap {
+    width: 50%;
+    position: relative;
+}
+
+.aa {
+    position: absolute;
+    top: -18px;
+    left: 0;
+    width: 55%;
+    height: 36px;
+    background-color: #c9f3e7;
+}
+
+.ap img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.at {
+    width: 50%;
+}
+
+.at h2 {
+    font-size: 32px;
+    color: #061800;
+    margin-bottom: 24px;
+}
+
+.at p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #495057;
+    margin-bottom: 18px;
+}
+
+/* ТЕЛЕФОН */
+@media (max-width: 500px) {
+    header {
+        padding: 20px;
+    }
+
+    .list {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
     .section {
         flex-direction: column-reverse;
         padding: 50px 20px;
@@ -102,21 +165,24 @@ header{
         width: 100%;
     }
 
-    .list {
-        display: none;
+    .about {
+        padding: 64px 20px;
     }
 
-    .menu {
-        display: block;
+    .aw {
+        flex-direction: column;
+        gap: 36px;
     }
 
-    .item {
+    .ap {
         width: 100%;
     }
-    .list{
-        display: none;
+
+    .at {
+        width: 100%;
     }
-    .menu{
-        display: block;
+
+    .at h2 {
+        font-size: 26px;
     }
 }
