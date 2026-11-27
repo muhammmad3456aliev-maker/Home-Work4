@@ -8,7 +8,6 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-
 header {
     max-width: 1200px;
     margin: auto;
@@ -26,7 +25,6 @@ header {
 .menu {
     display: none;
 }
-
 
 .section {
     display: flex;
@@ -84,7 +82,6 @@ header {
     top: 0;
     left: 50px;
 }
-
 
 .about {
     background-color: #f7f9f9;
@@ -209,6 +206,7 @@ header {
     line-height: 1.6;
     color: #5a626a;
 }
+
 .tes {
     background-color: #ffffff;
     padding: 100px 24px;
@@ -291,6 +289,7 @@ header {
 .dot.active {
     background-color: #55b99a;
 }
+
 .contact {
     background-color: #f7f9f9;
     padding: 100px 24px;
@@ -358,6 +357,58 @@ header {
     height: 20px;
     color: #63b995;
 }
+
+.footer {
+    background: #69B99D;
+    padding: 50px 24px;
+}
+
+.fw {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fi {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fi img {
+    width: 180px;
+}
+
+.fi p {
+    color: white;
+}
+
+.fs {
+    display: flex;
+    gap: 20px;
+}
+
+.fs img {
+    width: 24px;
+    height: 24px;
+}
+.flogo {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.flogo span {
+    color: #142c25;
+}
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
 @media (max-width: 500px) {
     header {
         padding: 20px;
@@ -461,6 +512,7 @@ header {
         width: 100%;
         padding: 28px 20px;
     }
+
     .contact {
         padding: 64px 20px;
     }
@@ -480,6 +532,24 @@ header {
     }
 
     .cbtn {
+        justify-content: center;
+    }
+
+    .footer {
+        padding: 48px 20px;
+    }
+
+    .fw {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .fi {
+        align-items: center;
+        text-align: center;
+    }
+
+    .fs {
         justify-content: center;
     }
 }
